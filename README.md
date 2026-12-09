@@ -83,29 +83,20 @@ como `wallpaper.jpg` en la misma carpeta (usa una imagen tuya o con permiso):
 Aplícalo con `tools/theme.sh` (Mac/Linux) o `tools\theme.ps1` (Windows), como explica
 [`themes/README.md`](themes/README.md).
 
-## Fondos de cerezos
+## El fondo
 
-Cinco fondos nocturnos de cerezos, dibujados por código para este diseño (1280×720, dominio público CC0). Puedes
-usarlos libremente:
-
-| | | |
-|---|---|---|
-| ![Luna](diseno/fondos/wallpapers/01-luna.jpg) | ![Atardecer](diseno/fondos/wallpapers/02-atardecer.jpg) | ![Pagoda](diseno/fondos/wallpapers/03-pagoda.jpg) |
-| ![Lago](diseno/fondos/wallpapers/04-lago.jpg) | ![Paseo](diseno/fondos/wallpapers/05-paseo.jpg) | |
-
-Para ponerlos:
-
-- **Uno fijo:** copia el que quieras a la carpeta de tu tema como `wallpaper.jpg`.
-- **Que vayan cambiando:** copia la carpeta [`diseno/fondos/wallpapers`](diseno/fondos/wallpapers) dentro de tu tema
-  (queda `themes/mi-cerezo/wallpapers/`) y añade al `config.json` `"wallpaper_rotation_minutes": 30` y
-  `"wallpaper_order": "shuffle"`.
-- **Volver a generarlos** (o cambiarles los colores): `tools/venv/bin/python diseno/fondos/make_wallpapers.py`
-  (en Windows `tools\venv\Scripts\python`).
-
-El fondo de las capturas es un fotograma del
+El fondo de las capturas es el
 [Cherry Blossom Live Wallpaper de LiveLayer](https://livelayerapp.com/wallpaper/cherry-blossom-live-wallpaper/).
-No se incluye en el repo porque es de otro sitio; si te gusta, descárgalo desde su página y ponlo como
-`wallpaper.jpg` en tu tema.
+No viene en este repo porque es de LiveLayer (para uso personal); descárgalo desde su página con **Save MP4**.
+
+El launcher usa una imagen fija, no video. Saca un fotograma del MP4 y guárdalo como `wallpaper.jpg` en la carpeta de
+tu tema, por ejemplo con [ffmpeg](https://ffmpeg.org/):
+
+```
+ffmpeg -ss 2 -i cherry-blossom.mp4 -frames:v 1 -vf scale=1280:720 -q:v 3 wallpaper.jpg
+```
+
+Los pétalos que caen (`falling_petals`) le dan el movimiento encima de la imagen.
 
 ## Instálalo con un asistente de IA (prompt)
 
@@ -132,8 +123,9 @@ themes/README.md, y respeta todas las reglas de seguridad de AGENTS.md y PROMPT.
 4. Launcher: compílalo e instálalo con launcher/build-and-install.sh (HOME_KEY_SERVICE=1 si hace falta), respetando
    la sección "Launcher" de PROMPT.md, y confirma con mFocusedApp que quedó como inicio. Lint sin errores.
 5. Tema: crea themes/mi-cerezo con el config.json de la sección "El tema" del README. Pregúntame qué apps quiero en
-   el dock y en qué orden (dock_apps) y qué fondo uso; revisa que sea mío o con permiso y pásalo por
-   tools/strip_meta.py antes de guardarlo como wallpaper.jpg. Aplícalo con tools/theme.sh o tools\theme.ps1.
+   el dock y en qué orden (dock_apps). Para el fondo, pídeme que descargue el MP4 del Cherry Blossom Live
+   Wallpaper de LiveLayer (enlace en la sección "El fondo") o que te dé otra imagen mía; saca un fotograma a
+   1280x720, pásalo por tools/strip_meta.py y guárdalo como wallpaper.jpg en el tema. Aplícalo con tools/theme.sh o tools\theme.ps1.
 6. Barra de música: actívala con cmd notification allow_listener com.gathin.tvhome/.GuardRevival y pídeme que ponga
    algo a sonar para comprobarla.
 7. Comprueba con capturas: Inicio, el dock desplazándose a la derecha, el menú de Entradas, el de Internet, el panel
