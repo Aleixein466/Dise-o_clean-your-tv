@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Secondary text of a menu row (an input's "Connected", a setting's state). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:color="#CC2A1626" />
+    <item android:color="@color/skin_text_dim" />
+</selector>

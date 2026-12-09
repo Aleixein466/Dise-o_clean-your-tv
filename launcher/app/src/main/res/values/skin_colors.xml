@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Personal skin for the settings screen and the menus, in the colours of the "cerezos" theme: soft sakura pink on
+     translucent dark glass, like the dock's band (no real blur: this TV has none). Change the palette here only. -->
+<resources>
+    <!-- Launcher settings: a soft night-plum gradient (skin_page_bg.xml). -->
+    <color name="skin_page_top">#FF22152A</color>
+    <color name="skin_page_bottom">#FF0C0912</color>
+    <color name="skin_block">#EBF7B7CD</color>
+    <color name="skin_on_block">#FF2A1626</color>
+    <color name="skin_title">#FFF7B7CD</color>
+    <color name="skin_label">#FFF9DCE6</color>
+    <color name="skin_text_rest">#E6F7E9EF</color>
+    <color name="skin_text_dim">#B3F2C9D8</color>
+    <color name="skin_glass">#73171019</color>
+    <color name="skin_glass_edge">#24FFFFFF</color>
+    <color name="skin_selected_fill">#40F6A9C4</color>
+    <color name="skin_selected_edge">#B3F6A9C4</color>
+    <color name="skin_menu_bg">#C7171019</color>
+    <color name="skin_menu_edge">#2EFFD6E4</color>
+</resources>

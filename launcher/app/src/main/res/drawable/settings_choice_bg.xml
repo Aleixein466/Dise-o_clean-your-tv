@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings choices as soft glass pills (skin_colors.xml): focused, a sakura pill; selected, a pink tint with a thin
+     pink edge; rest, dark glass with a faint light edge, like the dock band. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/skin_block" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/skin_selected_fill" />
+            <stroke android:width="1.5dp" android:color="@color/skin_selected_edge" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/skin_glass" />
+            <stroke android:width="1dp" android:color="@color/skin_glass_edge" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</selector>

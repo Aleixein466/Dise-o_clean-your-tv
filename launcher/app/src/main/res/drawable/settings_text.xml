@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings choice text: dark on the focused sakura block, pink when selected, light otherwise. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:color="@color/skin_on_block" />
+    <item android:state_selected="true" android:color="@color/skin_title" />
+    <item android:color="@color/skin_text_rest" />
+</selector>

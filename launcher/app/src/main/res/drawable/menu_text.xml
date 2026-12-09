@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu row text and icons: light pink at rest, dark on the sakura block of the focused row. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:color="@color/skin_on_block" />
+    <item android:color="@color/skin_label" />
+</selector>

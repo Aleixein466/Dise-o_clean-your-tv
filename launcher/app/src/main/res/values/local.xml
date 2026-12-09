@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Local switches for one TV (JLC 2K Google TV), on the local/now-playing branch only. -->
+<resources>
+    <!-- A "now playing" bar under the clock while an app plays media (ported from PR #2730). Needs the GuardRevival
+         notification listener allowed: cmd notification allow_listener com.gathin.tvhome/.GuardRevival -->
+    <bool name="now_playing">true</bool>
+    <!-- Cherry petals drifting over the wallpaper while Home is started (PetalsView). -->
+    <bool name="falling_petals">true</bool>
+</resources>
