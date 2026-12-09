@@ -15,30 +15,24 @@ Probado en un **JLC 2K Google TV (Android 14)**.
 
 ## Antes y después
 
-Las capturas son de la TV real. El fondo está desenfocado y se taparon el nombre de la red Wi-Fi, la música y algunas
-apps.
+Capturas de la TV real: antes con el inicio de Google TV, después con este diseño. Solo se tapó el nombre de la red
+Wi-Fi.
 
-**Inicio: de dock con cuadrícula a una sola fila que se desplaza**
+**Inicio**
 
-| Antes | Después |
+| Antes (Google TV) | Después |
 |---|---|
-| ![Inicio antes: dock y cuadrícula de apps](diseno/inicio-antes.jpg) | ![Inicio después: todas las apps en una fila](diseno/inicio-despues.jpg) |
+| ![Inicio de Google TV](diseno/inicio-antes.jpg) | ![Inicio estilo cerezo con el dock de una fila](diseno/inicio-despues.jpg) |
 
-**Panel de Ajustes: primera versión (bloques rectos, estilo Edgerunners) y versión final (vidrio suave)**
+**Ajustes**: el botón Ajustes abría los ajustes de Google TV; ahora abre el panel de vidrio del launcher.
 
-| Antes | Después |
+| Antes (Google TV) | Después |
 |---|---|
-| ![Panel de ajustes con bloques rectos](diseno/panel-antes.jpg) | ![Panel de ajustes de vidrio redondeado](diseno/panel-despues.jpg) |
+| ![Ajustes de red de Google TV](diseno/ajustes-antes.jpg) | ![Panel de ajustes de vidrio cerezo](diseno/ajustes-despues.jpg) |
 
 **Ajustes del lanzador**
 
-| Antes | Después |
-|---|---|
-| ![Ajustes del lanzador con bloques rectos](diseno/ajustes-antes.jpg) | ![Ajustes del lanzador con píldoras redondeadas](diseno/ajustes-despues.jpg) |
-
-**Menú nuevo del botón de Internet** (primera versión; la final usa el mismo vidrio redondeado del panel)
-
-![Menú de red con la red actual y Redes e Internet](diseno/red-menu.jpg)
+![Ajustes del lanzador con píldoras redondeadas](diseno/ajustes-lanzador.jpg)
 
 ## Qué cambia respecto a CleanYourTV
 
@@ -108,7 +102,7 @@ Para ponerlos:
 - **Volver a generarlos** (o cambiarles los colores): `tools/venv/bin/python diseno/fondos/make_wallpapers.py`
   (en Windows `tools\venv\Scripts\python`).
 
-El fondo de las capturas de arriba es un fotograma del
+El fondo de las capturas es un fotograma del
 [Cherry Blossom Live Wallpaper de LiveLayer](https://livelayerapp.com/wallpaper/cherry-blossom-live-wallpaper/).
 No se incluye en el repo porque es de otro sitio; si te gusta, descárgalo desde su página y ponlo como
 `wallpaper.jpg` en tu tema.
